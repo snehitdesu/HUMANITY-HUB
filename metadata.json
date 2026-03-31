@@ -1,0 +1,5 @@
+{
+  "name": "Humanity Hub",
+  "description": "A cinematic, modern NGO platform dedicated to global impact and community empowerment.",
+  "requestFramePermissions": ["geolocation"]
+}
